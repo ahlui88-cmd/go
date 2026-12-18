@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>打开清单</title>
+</head>
+<body>
+<p>正在打开清单……</p>
+<p><a id="go" href="http://100.73.50.142:8790/">没有自动打开的话，按这里</a></p>
+<p>打不开的话，先确认这台设备的专用通道（NetBird）已经连上。</p>
+<script>
+// 这一页是公开的，只做一件事：转去清单的网址。去哪里是写死的，不从网址里读。
+// # 后面的登录码不会传给放这一页的服务器，原样带去清单那边。
+var to = 'http://100.73.50.142:8790/' + location.hash;
+document.getElementById('go').href = to;
+location.replace(to);
+</script>
+</body>
+</html>
